@@ -1,0 +1,7 @@
+# UniOS public research review package v0.2
+Global AI-Native University Initiative 2027–2035. UniOS is a worldwide university operating system, not Nepal-specific. SES is a functional reference, not a mandatory stack; preserve required functionality without legacy migration. Private source and backups excluded.
+## Proposed requirements
+Configurable organization hierarchy and academic authority; shared course catalogue; immutable published syllabus and curriculum versions; separate definition and delivery; optional cohorts; academic stages distinct from actual periods; shared calendars with authorized overrides; annual, semester, trimester, quarter, modular and self-paced learning; separate identity, programme enrollment, course registration and group membership; parallel enrollments, repeats, electives, transfers and credit recognition.
+Automatic progression at academic period end; manual at new period start; semi-automatic on official evaluation eligibility with authorized review/reversal. Persistent manual overrides, transactional updates and history. Teacher authority over official grades; AI advisory. Research consent independent of education access. Tenant isolation, regional compliance, measured scalability.
+## Status
+Exploratory SQLite prototype only; no production approval. Full SES parity, global regulations coverage, PostgreSQL concurrency, authorization, calendar inheritance and scheduler remain unvalidated. Research agenda R138. No claim of completed independent review.
